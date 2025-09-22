@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaung Htet Thant Zin - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #0b2e59;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    nav h1 {
+      color: white;
+      font-size: 1.2rem;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #66ccff;
+    }
+
+    /* Section General */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #004080;
+      font-size: 2rem;
+    }
+
+    /* Hero */
+    #home {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: linear-gradient(90deg, #0b2e59, #004080);
+      color: white;
+      text-align: center;
+    }
+    #home img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-bottom: 1rem;
+      object-fit: cover;
+    }
+    #home h1 {
+      font-size: 2rem;
+    }
+    #home p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    /* About */
+    #about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* Photos */
+    #photos .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    #photos .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    #photos .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Contact */
+    #contact ul {
+      list-style: none;
+      max-width: 500px;
+      margin: auto;
+      text-align: center;
+    }
+    #contact li {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #0b2e59;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    @media(max-width: 768px) {
+      nav ul {
+        gap: 1rem;
+      }
+      #home h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <h1>Kaung Htet Thant Zin (Severus Leon) </h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <img src="IMG_1372.jpg" alt="Profile Picture">
+    <h1>Kaung Htet Thant Zin (Severus Leon) </h1>
+    <p>Network Engineer</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a responsible and dedicated student with strong teamwork and collaboration skills. As a Network Engineering student, I am eager to apply the knowledge and experiences I have gained to achieve both personal growth and contribute effectively to future projects and opportunities.</p>
+  </section>
+
+  <!-- Experience Section -->
+      <section>
+        <h3>Experience</h3>
+        <ul>
+          <li><b>Programming & Web Development</b> – Developed websites and coding projects for university assignments.</li>
+          <li><b>Virtualization & Networking Labs</b> – Managed VMs using VMware/VirtualBox for routing, switching, and security.</li>
+          <li><b>Database Fundamentals</b> – Learned SQL, data modeling, and relational database design.</li>
+          <li><b>IT Project Management</b> – Gained knowledge in project planning, task scheduling, and teamwork.</li>
+        </ul>
+      </section>
+
+<!-- Education Section -->
+<section>
+  <h3>Education</h3>
+  <ul>
+    <li><b>Level 3 Diploma in IT</b> – Info Myanmar Vocational School (2024–2025)</li>
+    <li><b>Higher National Certificate in Network Engineering</b> – Info Myanmar College (2025–2026)</li>
+    <li><b>High School</b> – Basic Education High School</li>
+  </ul>
+</section>
+
+<!-- Languages Section -->
+<section>
+  <h3>Languages</h3>
+  <ul>
+    <li>Burmese – Native</li>
+    <li>English – Basic </li>
+  </ul>
+</section>
+
+<!-- Personal Skills Section -->
+<section>
+  <h3>Personal Skills</h3>
+  <ul>
+    <li>Teamwork & Collaboration</li>
+    <li>Leadership & Responsibility</li>
+    <li>Creativity in Design</li>
+    <li>Time Management</li>
+    <li>Problem Solving & Critical Thinking</li>
+  </ul>
+</section>
+
+  <!-- Photos Section -->
+  <section id="photos">
+    <h2>Photos</h2>
+    <div class="gallery">
+      <img src="Screenshot 2025-09-15 at 08.31.44.jpg" alt="Portfolio Photo 1">
+      <img src="Screenshot 2025-09-15 at 08.23.21.jpg" alt="Portfolio Photo 2">
+      <img src="Screenshot 2025-09-15 at 08.38.04.jpg" alt="Portfolio Photo 3">
+    </div>
+  </section>
+
+  <i class="fa fa-download"></i> <center>Download Resume</center>
+
+
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>📞 09428762755</li>
+      <li>✉️ erenhated@gmail.com</li>
+      <li>📍 No (16), Ba Day Thar Road, Yangon</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Kaung Htet Thant Zin | Portfolio</p>
+  </footer>
+</body>
+</html>
